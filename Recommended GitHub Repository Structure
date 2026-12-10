@@ -1,0 +1,27 @@
+Organize your repository like this:
+
+
+python-examples/
+│
+├── README.md
+│
+├── 01_python_basics.py
+├── 02_variables_datatypes.py
+├── 03_operators.py
+├── 04_conditional_statements.py
+├── 05_loops.py
+├── 06_functions.py
+├── 07_collections.py
+├── 08_string_manipulation.py
+├── 09_file_handling.py
+├── 10_exception_handling.py
+├── 11_oops.py
+│
+├── 12_modules/
+│   ├── main.py
+│   └── math_operations.py
+│
+├── 13_python_libraries.py
+├── 14_practical_programs.py
+│
+└── requirements.txt
