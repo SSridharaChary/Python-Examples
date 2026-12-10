@@ -1,0 +1,22 @@
+1. Clone the repository
+bash
+git clone https://github.com/your-username/python-examples.git
+
+2. Navigate to the project directory
+bash
+cd python-examples
+
+3. Run a Python example
+bash
+python filename.py
+
+💡 Example
+python
+# Hello World Program
+
+print("Hello, World!")
+Output:
+
+
+text
+Hello, World!
